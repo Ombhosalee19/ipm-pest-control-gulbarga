@@ -7,7 +7,7 @@ import {
   MessageCircle,
 } from 'lucide-react'
 import { useState } from 'react'
-import commercialImg from '../assets/commercial-hospitality.jpg'
+import commercialImg from '../assets/commercial-spraying.jpg'
 import { COMMERCIAL_SECTORS } from '../data/commercial'
 import { buildWhatsAppUrl } from '../utils/contact'
 import { IPM_EASE } from '../utils/motion'
@@ -166,21 +166,28 @@ export function CommercialSection({ onEnquireSector }: CommercialSectionProps) {
             <div className="relative overflow-hidden rounded-[32px] border border-[#F6F4EE]/14 shadow-[0_32px_90px_rgba(0,0,0,0.45)]">
               <img
                 src={commercialImg}
-                alt="Spotless modern hospitality dining hall and glass atrium at twilight representing five-star commercial pest hygiene"
+                alt="Commercial pest control specialist in full PPE suit, respirator and face shield spraying indoors"
                 loading="lazy"
-                className="aspect-[16/11] w-full object-cover"
+                className="aspect-[16/11] w-full object-cover object-top"
               />
               <div
                 aria-hidden="true"
-                className="absolute inset-0 bg-gradient-to-t from-[#08140F]/80 via-transparent to-transparent"
+                className="absolute inset-0 bg-gradient-to-t from-[#08140F]/85 via-[#08140F]/15 to-transparent"
               />
+              <span className="absolute top-5 left-5 inline-flex items-center gap-2 rounded-full border border-emerald-400/45 bg-[#08140F]/85 px-4 py-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-emerald-300 backdrop-blur-md shadow-lg">
+                <span className="relative flex h-2 w-2" aria-hidden="true">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+                </span>
+                Open 24 Hours
+              </span>
               <div className="absolute bottom-6 left-6 right-6 flex flex-wrap items-end justify-between gap-4">
-                <div className="rounded-2xl border border-[#F6F4EE]/18 bg-[#08140F]/72 px-5 py-4 backdrop-blur-md">
+                <div className="rounded-2xl border border-[#F6F4EE]/18 bg-[#08140F]/78 px-5 py-4 backdrop-blur-md">
                   <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#E5B762]">
                     Zero-Downtime Scheduling
                   </p>
                   <p className="mt-1 font-serif text-xl text-[#F6F4EE]">
-                    Open 24 Hrs for Gulbarga Businesses
+                    Open 24 Hours · Commercial &amp; All-India AMC
                   </p>
                 </div>
               </div>
