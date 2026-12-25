@@ -35,6 +35,8 @@ const PROPERTY_OPTIONS: readonly PropertyType[] = [
 const PEST_OPTIONS = [
   'Cockroaches',
   'Termites',
+  'Porous Piping',
+  'Snake Safety',
   'Bed Bugs',
   'Rodents',
   'Mosquitoes',

@@ -177,7 +177,7 @@ export function ServiceDrawer({ service, onClose, onRequestQuote }: ServiceDrawe
               <div className="grid grid-cols-2 gap-2.5">
                 <a
                   href={buildWhatsAppUrl(
-                    `Hello IPM Pest Control Service (Gulbarga), I would like to enquire about ${service.title}.`
+                    `Hello Integrated Pest Management Services, I would like to enquire about ${service.title}.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

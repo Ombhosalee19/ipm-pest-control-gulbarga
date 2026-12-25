@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion'
-import { ExternalLink, MapPin, Navigation } from 'lucide-react'
+import { ExternalLink, Globe2, MapPin, Navigation } from 'lucide-react'
 import { useState } from 'react'
 import outdoorImg from '../assets/service-outdoor.jpg'
-import { BUSINESS, SERVICE_AREAS } from '../data/business'
+import { BUSINESS, REGIONAL_BRANCHES, SERVICE_AREAS } from '../data/business'
 import { IPM_EASE } from '../utils/motion'
 import { Reveal } from './MotionPrimitives'
 
@@ -25,18 +25,49 @@ export function AreasMapSection({ onSelectLocalityEnquire }: AreasMapSectionProp
           <div className="lg:col-span-6 space-y-8">
             <Reveal>
               <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#1E6B4B]">
-                06 · Local Coverage Across Kalaburagi
+                06 · Branches &amp; Pan-India Reach
               </p>
               <h2 className="mt-3 font-sans text-3xl sm:text-5xl font-semibold tracking-[-0.03em] leading-[1.08] text-[#0D1F18]">
-                Dispatched from{' '}
+                Regional branches,{' '}
                 <em className="font-serif font-normal italic text-[#1E6B4B]">
-                  Station Bazar.
+                  all over India.
                 </em>
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#526058]">
-                Based right near SVP Circle on Station Main Road (585102), reaching homes,
-                apartments, hospitals, restaurants, and godowns throughout Gulbarga.
+                Headquartered at 1st SR, Chamber One-way, Station Rd, near Dr.Arif Chest
+                Hospital, Shambhognlli, Kalaburagi with active branches in{' '}
+                <strong>Bidar, Vijayapura &amp; Yadgiri</strong>—and mobile project teams
+                available nationwide for commercial, industrial &amp; porous piping contracts.
               </p>
+            </Reveal>
+
+            <Reveal delay={0.06}>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {REGIONAL_BRANCHES.map((branch) => (
+                  <div
+                    key={branch.id}
+                    className="rounded-2xl border border-[#CED6CB] bg-white p-4 shadow-[0_6px_22px_rgba(13,31,24,0.04)]"
+                  >
+                    <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#1E6B4B]">
+                      {branch.role}
+                    </p>
+                    <h3 className="mt-1 font-serif text-lg font-medium text-[#0D1F18]">
+                      {branch.city}
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-[#526058]">
+                      {branch.note}
+                    </p>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-3 flex items-center gap-3 rounded-2xl border border-[#1E6B4B]/25 bg-[#0D1F18] px-5 py-3.5 text-xs text-[#F6F4EE]">
+                <Globe2 className="h-4 w-4 shrink-0 text-[#E5B762]" />
+                <span>
+                  <strong className="text-[#E5B762]">All Over India Service:</strong>{' '}
+                  Commercial AMC, warehouse fumigation, porous piping &amp; anti-termite
+                  projects dispatched nationwide.
+                </span>
+              </div>
             </Reveal>
 
             <Reveal delay={0.08}>
@@ -117,19 +148,30 @@ export function AreasMapSection({ onSelectLocalityEnquire }: AreasMapSectionProp
                     {BUSINESS.addressLine1}, {BUSINESS.locality}
                   </p>
                 </div>
-                <a
-                  href={BUSINESS.googleMapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[#CED6CB] px-3.5 py-2 text-xs font-semibold text-[#0D1F18] transition-colors hover:border-[#1E6B4B] hover:text-[#1E6B4B]"
-                >
-                  <span>Directions</span>
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
+                <div className="flex flex-wrap gap-2">
+                  <a
+                    href={BUSINESS.googleMapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#CED6CB] px-3.5 py-2 text-xs font-semibold text-[#0D1F18] transition-colors hover:border-[#1E6B4B] hover:text-[#1E6B4B]"
+                  >
+                    <span>Google Maps</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                  <a
+                    href={BUSINESS.googleMapsDirectionsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-[#0D1F18] px-3.5 py-2 text-xs font-semibold text-[#F6F4EE] transition-colors hover:bg-[#1E6B4B]"
+                  >
+                    <Navigation className="h-3.5 w-3.5 text-[#E5B762]" />
+                    <span>Directions</span>
+                  </a>
+                </div>
               </div>
               <div className="aspect-[4/3] w-full bg-[#E6EAE3]">
                 <iframe
-                  title="Map of IPM Pest Control Service near SVP Circle, Station Bazar, Kalaburagi"
+                  title="Map of Integrated Pest Management Services, 1st SR Chamber One-way Station Rd, Shambhognlli, Kalaburagi"
                   src={BUSINESS.googleMapsEmbedUrl}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

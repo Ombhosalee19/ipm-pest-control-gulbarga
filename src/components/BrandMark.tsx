@@ -44,17 +44,14 @@ export function BrandMark({ light = true, compact = false }: BrandMarkProps) {
       </svg>
       <span className="flex flex-col leading-none">
         <span
-          className={`font-serif text-lg sm:text-xl font-medium tracking-tight ${titleColor}`}
+          className={`font-serif text-[15px] sm:text-[17px] font-medium tracking-tight ${titleColor}`}
         >
-          ipm<sup className="ml-0.5 font-sans text-[10px] font-semibold text-[#D49A3A]">™</sup>{' '}
-          <span className="font-sans text-sm sm:text-[15px] font-semibold tracking-wide">
-            Pest Control
-          </span>
+          Integrated Pest Management
         </span>
         <span
-          className={`mt-1 font-mono text-[9px] uppercase tracking-[0.18em] ${subtitleColor}`}
+          className={`mt-1 font-mono text-[9px] uppercase tracking-[0.16em] ${subtitleColor}`}
         >
-          Est. 2000 · Gulbarga
+          Est. 2014 · All Over India
         </span>
       </span>
     </span>

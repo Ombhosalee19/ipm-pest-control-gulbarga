@@ -1,22 +1,25 @@
-# IPM Pest Control Service — Gulbarga (Kalaburagi)
+# Integrated Pest Management Services
 
-Modern, animated web application for **IPM Pest Control Service (`ipm™` — Integrated Pest Management Services)**, Station Bazar, Gulbarga (Kalaburagi), Karnataka.
+Modern, animated website for **Integrated Pest Management Services** (`Est. 2014`, **IPCA Member**), headquartered in Station Bazar, Gulbarga (Kalaburagi) with branches in **Bidar, Vijayapura, and Yadgiri** — offering services **All Over India**.
 
 - **Live Website**: https://ombhosalee19.github.io/ipm-pest-control-gulbarga/
-- **Established**: 2000 (26 Years in Business) · **IPCA Member**
+- **Active Justdial Listing**: https://www.justdial.com/Gulbarga/Integrated-Pest-Management-Services-Gulbarga-Railway-Station-Station-Bazar/9999P8472-8472-150617164153-P3X5_BZDET (`4.7★` · `35 Ratings`)
 - **Direct Call / WhatsApp**: Santosh Nigade — `8050995502` / `9880019135`
 - **Additional Contact**: Kumar Nigade — `9035865182`
-- **Justdial Helplines**: `08460453272` · `08487864752`
-- **Address**: S.R. Chambers, 1st Floor, One Way Station Road, Near SVP Circle & Railway Station, Station Bazar, Gulbarga (Kalaburagi), Karnataka – 585102
-- **Branches**: Gulbarga · Solapur · Pune · Mumbai · Kolhapur
+- **Justdial Helpline**: `08487864752`
+- **Head Office**: 1st SR, Chamber One-way, Station Rd, near Dr.Arif Chest Hospital, Shambhognlli, Kalaburagi, Karnataka 585101
+- **Branches**: Gulbarga · Bidar · Vijayapura · Yadgiri (**Services All Over India**)
 
-## Tech Stack
+## Featured Services
 
-- **React 19** + **TypeScript** + **Vite 8**
-- **Tailwind CSS v4**
-- **Framer Motion** (scroll-linked animations, parallax hero, layout transitions, reduced-motion support)
-- **Lucide React** iconography
-- **Vitest** + **Testing Library** + **oxlint**
+- Anti-Termite Protection & Wood Borer
+- **Porous Piping (Reticulation Anti-Termite System)**
+- **Snake Safety & Rescue Control**
+- Cockroach & Kitchen Gel Control
+- Bed Bug Eradication
+- Rodent Management & Proofing
+- Mosquito & Courtyard Defense
+- General Pest, Herbal & Disinfection Fumigation
 
 ## Local Development
 
@@ -27,7 +30,5 @@ npx vitest run   # run unit & component tests
 npm run lint     # run oxlint
 npm run build    # type-check & build production bundle
 ```
-
-## Deployment
 
 Deployed automatically to **GitHub Pages** on every push to `main` via `.github/workflows/deploy.yml`.

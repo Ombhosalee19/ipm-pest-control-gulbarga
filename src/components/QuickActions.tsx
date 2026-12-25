@@ -18,7 +18,7 @@ export function QuickActions({ onEnquireClick }: QuickActionsProps) {
   }, [])
 
   const whatsappHref = buildWhatsAppUrl(
-    'Hello IPM Pest Control Service (Gulbarga), I would like to enquire about pest control services.'
+    'Hello Integrated Pest Management Services, I would like to enquire about pest management services.'
   )
 
   return (

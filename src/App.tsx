@@ -22,7 +22,7 @@ import type { PestService } from './data/services'
 export function App() {
   const [selectedService, setSelectedService] = useState<PestService | null>(null)
   const [enquiryService, setEnquiryService] = useState<string>(PEST_SERVICES[0].title)
-  const [enquiryLocality, setEnquiryLocality] = useState<string>('Station Bazar')
+  const [enquiryLocality, setEnquiryLocality] = useState<string>('Shambhognlli, Kalaburagi')
   const [toastMessage, setToastMessage] = useState<string | null>(null)
   const toastTimerRef = useRef<number | null>(null)
 

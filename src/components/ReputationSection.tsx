@@ -14,15 +14,15 @@ export function ReputationSection() {
               05 · Heritage &amp; Verified Reputation
             </p>
             <h2 className="mt-3 font-sans text-3xl sm:text-5xl font-semibold tracking-[-0.03em] leading-[1.08]">
-              A quarter-century of{' '}
+              Over a decade of{' '}
               <em className="font-serif font-normal italic text-[#E5B762] whitespace-nowrap">
-                local trust.
+                proven trust.
               </em>
             </h2>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-[#E6EAE3]/78">
-              IPCA Member and claimed across two Justdial listings with 81 combined ratings
-              in Gulbarga. Explore real field photos and read customer reviews directly on
-              Justdial.
+              Established in {BUSINESS.establishedYear} and verified on Justdial with{' '}
+              {BUSINESS.rating}★ ({BUSINESS.ratingCount} ratings). IPCA Member headquartered in
+              Gulbarga, serving Bidar, Vijayapura, Yadgiri, and clients all over India.
             </p>
           </Reveal>
 
@@ -33,17 +33,8 @@ export function ReputationSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-[#D49A3A] px-5 py-3 text-sm font-semibold text-[#0D1F18] transition-colors hover:bg-[#E5B762]"
             >
-              <span>SVP Circle · {BUSINESS.rating}★</span>
+              <span>Justdial Listing · {BUSINESS.rating}★</span>
               <ExternalLink className="h-4 w-4" />
-            </a>
-            <a
-              href={BUSINESS.justdialAltUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-[#D49A3A]/55 bg-[#143025]/85 px-5 py-3 text-sm font-medium text-[#F6F4EE] transition-colors hover:border-[#E5B762]"
-            >
-              <span>Station Bazar · {BUSINESS.altRating}★</span>
-              <ExternalLink className="h-4 w-4 text-[#E5B762]" />
             </a>
             <a
               href={BUSINESS.justdialGalleryUrl}
@@ -73,11 +64,11 @@ export function ReputationSection() {
           <Reveal delay={0.1}>
             <div className="rounded-[26px] border border-[#F6F4EE]/12 bg-[#143025]/70 p-6">
               <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#CED6CB]/75">
-                Justdial Rating (Top Listing)
+                Justdial Rating
               </p>
               <div className="mt-3 flex items-baseline gap-2">
                 <span className="font-serif text-5xl text-[#F6F4EE]">
-                  <CountUp target={BUSINESS.altRating} decimals={1} />
+                  <CountUp target={BUSINESS.rating} decimals={1} />
                 </span>
                 <span className="text-sm text-[#CED6CB]/75">/ 5.0</span>
               </div>
@@ -99,10 +90,10 @@ export function ReputationSection() {
           <Reveal delay={0.16}>
             <div className="rounded-[26px] border border-[#F6F4EE]/12 bg-[#143025]/70 p-6">
               <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#CED6CB]/75">
-                Combined Ratings
+                Verified Reviews
               </p>
               <p className="mt-3 font-serif text-5xl text-[#F6F4EE]">
-                <CountUp target={BUSINESS.ratingCount + BUSINESS.altRatingCount} />
+                <CountUp target={BUSINESS.ratingCount} />
               </p>
               <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-emerald-300">
                 <ShieldCheck className="h-4 w-4" />
@@ -114,31 +105,36 @@ export function ReputationSection() {
           <Reveal delay={0.22}>
             <div className="rounded-[26px] border border-[#F6F4EE]/12 bg-[#143025]/70 p-6">
               <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#CED6CB]/75">
-                Service Window
+                Service Reach
               </p>
-              <p className="mt-3 font-serif text-5xl text-emerald-300">24h</p>
+              <p className="mt-3 font-serif text-4xl xl:text-5xl text-emerald-300">India</p>
               <p className="mt-2 text-sm text-[#E6EAE3]/82">
-                Open daily for home &amp; commercial calls
+                4 Karnataka branches + Pan-India dispatch
               </p>
             </div>
           </Reveal>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center gap-3 rounded-2xl border border-[#F6F4EE]/12 bg-[#143025]/60 px-6 py-4">
-          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#E5B762]">
-            Regional Branch Network
-          </span>
-          <span className="hidden sm:inline h-3.5 w-px bg-[#F6F4EE]/18" aria-hidden="true" />
-          <div className="flex flex-wrap gap-2">
-            {BUSINESS.branches.map((city) => (
-              <span
-                key={city}
-                className="rounded-full border border-[#F6F4EE]/16 bg-[#0D1F18]/70 px-3 py-1 text-xs font-medium text-[#F6F4EE]"
-              >
-                {city}
-              </span>
-            ))}
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#F6F4EE]/12 bg-[#143025]/60 px-6 py-4">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#E5B762]">
+              Active Branches
+            </span>
+            <span className="hidden sm:inline h-3.5 w-px bg-[#F6F4EE]/18" aria-hidden="true" />
+            <div className="flex flex-wrap gap-2">
+              {BUSINESS.branches.map((city) => (
+                <span
+                  key={city}
+                  className="rounded-full border border-[#F6F4EE]/16 bg-[#0D1F18]/70 px-3 py-1 text-xs font-medium text-[#F6F4EE]"
+                >
+                  {city}
+                </span>
+              ))}
+            </div>
           </div>
+          <span className="rounded-full border border-emerald-400/35 bg-emerald-500/12 px-3.5 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-emerald-300">
+            {BUSINESS.coverageNote}
+          </span>
         </div>
 
         <div className="mt-10 border-t border-[#F6F4EE]/12 pt-10">

@@ -35,7 +35,7 @@ export function Navbar({ onEnquireClick }: NavbarProps) {
   }, [mobileOpen])
 
   const whatsappHref = buildWhatsAppUrl(
-    'Hello IPM Pest Control Service (Gulbarga), I would like to book an inspection or request a quote.'
+    'Hello Integrated Pest Management Services, I would like to book an inspection or request a quote.'
   )
 
   return (
@@ -48,7 +48,7 @@ export function Navbar({ onEnquireClick }: NavbarProps) {
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <a href="#top" aria-label="IPM Pest Control Service Home" className="shrink-0">
+          <a href="#top" aria-label="Integrated Pest Management Services Home" className="shrink-0">
             <BrandMark light compact={scrolled} />
           </a>
 

@@ -53,6 +53,25 @@ describe('contact utilities', () => {
     expect(estimate.whatsappMessage).toContain('General Inspection')
   })
 
+  it('recommends porous piping reticulation and snake safety plans cleanly', () => {
+    const porous = computeServiceEstimate({
+      propertyType: 'villa',
+      areaSqFt: 2800,
+      pests: ['Porous Piping'],
+      urgency: 'standard',
+    })
+    expect(porous.planName).toBe('Porous Piping Reticulation System')
+
+    const snake = computeServiceEstimate({
+      propertyType: 'warehouse',
+      areaSqFt: 4500,
+      pests: ['Snake Safety'],
+      urgency: 'emergency',
+    })
+    expect(snake.planName).toBe('Snake Safety & Perimeter Proofing')
+    expect(snake.whatsappMessage).toContain('Integrated Pest Management Services')
+  })
+
   it('validates required fields in the enquiry form', () => {
     const invalid = validateEnquiryForm({
       name: 'A',
@@ -69,7 +88,7 @@ describe('contact utilities', () => {
     const valid = validateEnquiryForm({
       name: 'Prakash Rao',
       phone: '98765 43210',
-      locality: 'Station Bazar',
+      locality: 'Shambhognlli, Kalaburagi',
       propertyType: 'Home / Apartment',
       service: 'Anti-Termite Protection',
       message: 'Need morning inspection.',

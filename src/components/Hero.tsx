@@ -32,7 +32,7 @@ export function Hero({ onEnquireClick }: HeroProps) {
   const contentOpacity = useTransform(scrollYProgress, [0, 0.85], [1, 0.2])
 
   const whatsappHref = buildWhatsAppUrl(
-    'Hello IPM Pest Control Service (Gulbarga), I need pest control assistance and would like to enquire about an inspection.'
+    'Hello Integrated Pest Management Services, I need pest management assistance and would like to enquire about an inspection.'
   )
 
   return (
@@ -76,10 +76,8 @@ export function Hero({ onEnquireClick }: HeroProps) {
           >
             <span className="inline-flex items-center gap-1 text-[#E5B762]">
               <Star className="h-3.5 w-3.5 fill-[#E5B762]" />
-              <strong className="font-semibold">{BUSINESS.rating} / {BUSINESS.altRating}</strong>
-              <span className="text-[#F6F4EE]/75">
-                ({BUSINESS.ratingCount + BUSINESS.altRatingCount} Ratings)
-              </span>
+              <strong className="font-semibold">{BUSINESS.rating}</strong>
+              <span className="text-[#F6F4EE]/75">({BUSINESS.ratingCount} Justdial Ratings)</span>
             </span>
             <span className="h-3 w-px bg-[#F6F4EE]/20" aria-hidden="true" />
             <span className="inline-flex items-center gap-1.5 text-[#F6F4EE]/88">
@@ -89,7 +87,7 @@ export function Hero({ onEnquireClick }: HeroProps) {
             <span className="hidden sm:inline h-3 w-px bg-[#F6F4EE]/20" aria-hidden="true" />
             <span className="hidden sm:inline-flex items-center gap-1.5 text-emerald-300">
               <Clock className="h-3.5 w-3.5" />
-              {BUSINESS.hoursShort}
+              Est. {BUSINESS.establishedYear} · Pan-India
             </span>
           </motion.div>
 
@@ -101,7 +99,7 @@ export function Hero({ onEnquireClick }: HeroProps) {
                 transition={{ duration: 0.85, delay: 0.1, ease: IPM_EASE }}
                 className="block"
               >
-                Protecting Gulbarga
+                Integrated Pest
               </motion.span>
             </span>
             <span className="block overflow-hidden">
@@ -111,9 +109,9 @@ export function Hero({ onEnquireClick }: HeroProps) {
                 transition={{ duration: 0.85, delay: 0.2, ease: IPM_EASE }}
                 className="block"
               >
-                spaces for{' '}
+                Management{' '}
                 <em className="font-serif font-normal italic text-[#E5B762]">
-                  {BUSINESS.yearsInBusiness} years.
+                  since {BUSINESS.establishedYear}.
                 </em>
               </motion.span>
             </span>
@@ -125,9 +123,9 @@ export function Hero({ onEnquireClick }: HeroProps) {
             transition={{ duration: 0.75, delay: 0.36, ease: IPM_EASE }}
             className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-[#E6EAE3]/85"
           >
-            Integrated residential &amp; commercial pest management serving Station Bazar,
-            SVP Circle, and every neighborhood across Kalaburagi with calm, low-odor precision
-            since {BUSINESS.establishedYear}.
+            Headquartered in Gulbarga with branches in Bidar, Vijayapura &amp; Yadgiri—delivering
+            residential, commercial, industrial, porous piping &amp; snake safety solutions{' '}
+            <strong className="font-semibold text-[#F6F4EE]">all over India</strong>.
           </motion.p>
 
           <motion.div
@@ -187,16 +185,16 @@ export function Hero({ onEnquireClick }: HeroProps) {
           </div>
           <div className="py-5 pl-4 lg:px-6">
             <p className="font-serif text-2xl sm:text-3xl text-[#F6F4EE]">
-              {BUSINESS.altRating}★ / {BUSINESS.rating}★
+              {BUSINESS.rating} / 5
             </p>
             <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#CED6CB]/75">
-              2 Justdial Listings · {BUSINESS.ratingCount + BUSINESS.altRatingCount} Ratings
+              {BUSINESS.ratingCount} Justdial Ratings
             </p>
           </div>
           <div className="py-5 pr-4 lg:px-6">
-            <p className="font-serif text-2xl sm:text-3xl text-emerald-300">24 / 7</p>
+            <p className="font-serif text-2xl sm:text-3xl text-emerald-300">All India</p>
             <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#CED6CB]/75">
-              Residential &amp; Commercial
+              4 Branches · Pan-India Projects
             </p>
           </div>
           <div className="py-5 pl-4 lg:pl-6 flex items-center justify-between gap-3">
@@ -206,7 +204,7 @@ export function Hero({ onEnquireClick }: HeroProps) {
                 {BUSINESS.locality}
               </p>
               <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.16em] text-[#CED6CB]/75">
-                Near SVP Circle · 585102
+                Bidar · Vijayapura · Yadgiri
               </p>
             </div>
             <motion.a

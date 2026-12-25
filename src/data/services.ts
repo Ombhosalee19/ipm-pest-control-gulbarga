@@ -1,9 +1,11 @@
+import realFumigation from '../assets/real-fumigation.jpg'
+import realMosquito from '../assets/real-mosquito.jpg'
+import realPorousPiping from '../assets/real-porous-piping.jpg'
+import realRodent from '../assets/real-rodent.jpg'
+import realSnake from '../assets/real-snake.jpg'
+import realTermiteDamage from '../assets/real-termite-damage.jpg'
 import serviceBedroom from '../assets/service-bedroom.jpg'
-import serviceBotanical from '../assets/service-botanical.jpg'
 import serviceKitchen from '../assets/service-kitchen.jpg'
-import serviceOutdoor from '../assets/service-outdoor.jpg'
-import serviceRodent from '../assets/service-rodent.jpg'
-import serviceTermite from '../assets/service-termite.jpg'
 
 export type ServiceCategory = 'all' | 'residential' | 'commercial' | 'structural'
 
@@ -40,12 +42,12 @@ export const PEST_SERVICES: readonly PestService[] = [
     shortTitle: 'Termites',
     category: ['structural', 'residential', 'commercial'],
     summary:
-      'Moisture-led timber inspection and precision barrier protection safeguarding doors, wardrobes, roofs, and foundations from silent structural damage.',
-    methodLabel: 'Sub-Surface & Timber Barrier',
+      'Pre- and post-construction anti-termite barrier treatment and wood borer protection safeguarding doors, wardrobes, roofs, and foundations.',
+    methodLabel: 'Drilling & Barrier Treatment',
     duration: '2 – 6 hrs (size dependent)',
     cadence: 'Targeted Treatment + Annual Check',
-    image: serviceTermite,
-    imageAlt: 'Specialist gloved hand holding a wood moisture detector against warm teak paneling',
+    image: realTermiteDamage,
+    imageAlt: 'Macro real photograph of wood-boring and termite gallery damage inside natural timber',
     signs: [
       'Mud tubes along walls, skirting, or staircase bases',
       'Hollow-sounding teak frames or bubbling laminate paint',
@@ -54,20 +56,46 @@ export const PEST_SERVICES: readonly PestService[] = [
     protocol: [
       'Inspect damp zones, wooden joinery, plinths, and concealed wall junctions',
       'Apply precision anti-termite barrier treatment along perimeter and active galleries',
-      'Seal entry notes and advise on moisture prevention to deter re-infestation',
+      'Seal drilled holes cleanly and advise on moisture prevention to deter re-infestation',
     ],
     prepTip: 'Move light furniture slightly away from affected wall skirting before the team arrives.',
     safetyNote: 'Localized barrier application minimizes surface disruption inside occupied spaces.',
   },
   {
-    id: 'cockroach-control',
+    id: 'porous-piping',
     code: '02',
+    title: 'Porous Piping (Reticulation System)',
+    shortTitle: 'Porous Piping',
+    category: ['structural', 'residential', 'commercial'],
+    summary:
+      'Permanent sub-floor perforated reticulation piping installed during construction with flush junction boxes for drill-free anti-termite recharging.',
+    methodLabel: 'Sub-Floor Reticulation',
+    duration: '1 – 2 days (project size)',
+    cadence: 'One-Time Install + Periodic Recharge',
+    image: realPorousPiping,
+    imageAlt: 'Underground perforated porous pipe installed in a compacted gravel and soil construction trench',
+    signs: [
+      'New residential house, villa, apartment, hospital, or commercial plinth stage',
+      'High-value marble, granite, or wooden flooring you never want drilled later',
+      'Long-term termite-prone black-cotton or damp soil conditions',
+    ],
+    protocol: [
+      'Plan pipe loop layout beneath plinth beams, wall junctions, and wet-area perimeters',
+      'Lay durable porous piping network connected to discreet stainless/brass recharge boxes',
+      'Pressure-test and charge the network evenly beneath the slab before flooring is laid',
+    ],
+    prepTip: 'Best scheduled right after plinth filling and soil compaction, prior to PCC/tile work.',
+    safetyNote: 'Closed sub-floor distribution keeps termiticide underground and completely sealed away from living spaces.',
+  },
+  {
+    id: 'cockroach-control',
+    code: '03',
     title: 'Cockroach & Kitchen Gel Control',
     shortTitle: 'Cockroaches',
     category: ['residential', 'commercial'],
     summary:
-      'Discreet, low-odor gel baiting and harbor-zone sealing tailored for modern home kitchens, pantries, cafes, and hospitality prep zones.',
-    methodLabel: 'Odorless Targeted Gel',
+      'Discreet, odorless herbal & gel baiting tailored for modern home kitchens, pantries, cafes, hotels, and food-prep zones.',
+    methodLabel: 'Herbal & Odorless Gel',
     duration: '45 – 90 mins',
     cadence: 'Quarterly / Monthly for Kitchens',
     image: serviceKitchen,
@@ -87,7 +115,7 @@ export const PEST_SERVICES: readonly PestService[] = [
   },
   {
     id: 'bed-bug',
-    code: '03',
+    code: '04',
     title: 'Bed Bug Eradication',
     shortTitle: 'Bed Bugs',
     category: ['residential', 'commercial'],
@@ -113,17 +141,17 @@ export const PEST_SERVICES: readonly PestService[] = [
   },
   {
     id: 'rodent-management',
-    code: '04',
+    code: '05',
     title: 'Rodent Management & Proofing',
     shortTitle: 'Rodents',
     category: ['commercial', 'structural', 'residential'],
     summary:
-      'Audit-ready rodent exclusion, entry-point identification, and tamper-resistant monitoring stations protecting stockrooms, wiring, and homes.',
+      'Audit-ready rodent exclusion, entry-point proofing, and tamper-resistant bait stations protecting godowns, wiring, offices, and homes.',
     methodLabel: 'Exclusion + Bait Stations',
     duration: '1 – 2.5 hrs',
     cadence: 'Monthly AMC / Corrective Plan',
-    image: serviceRodent,
-    imageAlt: 'Ultra-clean modern commercial storage facility with dark green racking and sealed perimeter proofing',
+    image: realRodent,
+    imageAlt: 'Close-up real photograph of a brown rat near ground level representing rodent management and exclusion',
     signs: [
       'Scratching sounds in false ceilings, godowns, or wall cavities after dusk',
       'Gnawed electrical insulation, carton corners, or wooden door bottoms',
@@ -139,17 +167,17 @@ export const PEST_SERVICES: readonly PestService[] = [
   },
   {
     id: 'mosquito-outdoor',
-    code: '05',
+    code: '06',
     title: 'Mosquito & Courtyard Defense',
     shortTitle: 'Mosquitoes',
     category: ['residential', 'commercial'],
     summary:
-      'Targeted breeding-site inspection, larviciding, and evening perimeter protection for bungalows, gardens, terraces, and residential societies.',
+      'Targeted breeding-site inspection, larviciding, and evening perimeter protection for bungalows, gardens, campuses, and housing societies.',
     methodLabel: 'Larvicide + Perimeter Mist',
     duration: '45 – 120 mins',
     cadence: 'Bi-Weekly / Seasonal Monsoon Plan',
-    image: serviceOutdoor,
-    imageAlt: 'Manicured South Indian residential bungalow garden patio illuminated warmly at golden dusk',
+    image: realMosquito,
+    imageAlt: 'Sharp macro real photograph of a mosquito representing targeted mosquito and vector control',
     signs: [
       'Heavy dusk mosquito activity around verandas, planters, and entry doors',
       'Stagnant water inside saucers, sumps, coolers, or roof drain pockets',
@@ -164,29 +192,55 @@ export const PEST_SERVICES: readonly PestService[] = [
     safetyNote: 'Focused on perimeter resting zones and breeding sources rather than living rooms.',
   },
   {
+    id: 'snake-safety',
+    code: '07',
+    title: 'Snake Safety & Rescue Control',
+    shortTitle: 'Snake Safety',
+    category: ['residential', 'commercial', 'structural'],
+    summary:
+      'Calm, humane snake handling, safe relocation coordination, and compound proofing for villas, farmhouses, industrial plots, and campuses.',
+    methodLabel: 'Humane Capture & Proofing',
+    duration: '45 – 120 mins (site dependent)',
+    cadence: 'Urgent Call-Out / Seasonal Proofing',
+    image: realSnake,
+    imageAlt: 'Real close-up photograph of a coiled snake in green grass representing humane snake safety and control',
+    signs: [
+      'Sightings near garden hedges, rainwater drains, firewood piles, or storerooms',
+      'Shed snake skins along compound walls, basements, or vacant plots',
+      'Active rodent burrows attracting snakes toward residential or factory zones',
+    ],
+    protocol: [
+      'Keep family and staff at a safe distance while assessing species & location calmly',
+      'Coordinate safe, humane containment and responsible relocation away from habitats',
+      'Seal wall/gate gaps, clear attractants, and address underlying rodent activity',
+    ],
+    prepTip: 'Never attempt to corner or harm a snake—observe its direction safely from afar until help arrives.',
+    safetyNote: 'Prioritizes human safety and responsible wildlife-safe relocation practices.',
+  },
+  {
     id: 'general-pest',
-    code: '06',
-    title: 'General Pest & Preventive IPM',
+    code: '08',
+    title: 'General Pest & Disinfection Fumigation',
     shortTitle: 'General IPM',
     category: ['residential', 'commercial'],
     summary:
-      'Balanced, eco-conscious seasonal shield against ants, spiders, silverfish, lizards, and nuisance crawlers—keeping spaces effortlessly clean.',
-    methodLabel: 'Botanical-Aware IPM Care',
-    duration: '60 – 90 mins',
+      'Full-PPE disinfection fogging, herbal sprays, and seasonal IPM protection against ants, spiders, flies, silverfish, lizards, and ticks.',
+    methodLabel: 'PPE Fogging & Herbal IPM',
+    duration: '60 – 120 mins',
     cadence: 'Quarterly Preventive Plan',
-    image: serviceBotanical,
-    imageAlt: 'Minimalist amber glass botanical vials, neem leaves, eucalyptus sprigs and brass scoop on warm limestone',
+    image: realFumigation,
+    imageAlt: 'Real photograph of a pest management technician in full white PPE suit, respirator and goggles performing indoor fogging',
     signs: [
       'Recurring trails of ants near kitchens, balconies, or window frames',
       'Cobwebs, silverfish near books and wardrobes, or wall-dwelling lizards',
-      'Seasonal surges of crawling insects during Gulbarga summer and monsoon shifts',
+      'High commercial hygiene requirements across banks, clinics, and offices',
     ],
     protocol: [
       'Full interior & perimeter walkthrough checking cracks, moisture, and lighting attractants',
-      'Targeted residual and crack-and-crevice application tailored to observed pests',
+      'Targeted residual, herbal, or full-PPE ULV fogging tailored to observed pests',
       'Practical hygiene checklist keeping pest pressure low between visits',
     ],
-    prepTip: 'Tidy floor corners lightly so technicians can reach skirting and door thresholds.',
-    safetyNote: 'Applied conservatively using Integrated Pest Management principles.',
+    prepTip: 'Clear exposed food items and keep rooms accessible for the scheduled fogging window.',
+    safetyNote: 'Technicians wear full PPE and share exact ventilation re-entry timelines.',
   },
 ] as const

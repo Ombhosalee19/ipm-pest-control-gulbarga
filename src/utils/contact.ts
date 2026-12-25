@@ -71,7 +71,9 @@ export function computeServiceEstimate(input: EstimateInput): EstimateResult {
     input.propertyType === 'hospitality' ||
     input.propertyType === 'warehouse'
   const pestCount = Math.max(input.pests.length, 1)
-  const hasTermite = input.pests.includes('Termites')
+  const hasTermite = input.pests.includes('Termites') || input.pests.includes('Porous Piping')
+  const hasPorousPiping = input.pests.includes('Porous Piping')
+  const hasSnake = input.pests.includes('Snake Safety')
   const hasBedBug = input.pests.includes('Bed Bugs')
   const hasRodent = input.pests.includes('Rodents')
 
@@ -81,17 +83,21 @@ export function computeServiceEstimate(input: EstimateInput): EstimateResult {
   const minHours = Math.max(1, Math.round((baseHours + extraHours) * 2) / 2)
   const maxHours = minHours + (hasTermite || input.areaSqFt > 4000 ? 2 : 1)
 
-  const planName = isCommercial
-    ? input.propertyType === 'hospitality'
-      ? 'Commercial Hospitality IPM Program'
-      : input.propertyType === 'warehouse'
-        ? 'Industrial Storage Exclusion Plan'
-        : 'Commercial Workplace AMC Plan'
-    : hasTermite
-      ? 'Structural Termite & Home Shield'
-      : pestCount >= 3
-        ? 'Complete Home IPM Protection'
-        : 'Targeted Residential IPM Visit'
+  const planName = hasPorousPiping
+    ? 'Porous Piping Reticulation System'
+    : hasSnake
+      ? 'Snake Safety & Perimeter Proofing'
+      : isCommercial
+        ? input.propertyType === 'hospitality'
+          ? 'Commercial Hospitality IPM Program'
+          : input.propertyType === 'warehouse'
+            ? 'Industrial Storage Exclusion Plan'
+            : 'Commercial Workplace AMC Plan'
+        : hasTermite
+          ? 'Structural Termite & Home Shield'
+          : pestCount >= 3
+            ? 'Complete Home IPM Protection'
+            : 'Targeted Residential IPM Visit'
 
   const cadenceLabel =
     input.propertyType === 'hospitality' || input.propertyType === 'warehouse'
@@ -125,7 +131,7 @@ export function computeServiceEstimate(input: EstimateInput): EstimateResult {
 
   const selectedPests = input.pests.length > 0 ? input.pests.join(', ') : 'General Inspection'
   const whatsappMessage = [
-    `Hello IPM Pest Control Service (Gulbarga),`,
+    `Hello Integrated Pest Management Services,`,
     `I would like a quote for: ${planName}`,
     `• Property: ${PROPERTY_LABELS[input.propertyType]}`,
     `• Approx. Area: ${input.areaSqFt.toLocaleString('en-IN')} sq. ft.`,
@@ -154,14 +160,14 @@ export function validateEnquiryForm(values: EnquiryFormValues): ValidationErrors
     errors.phone = 'Please enter a valid 10-digit phone number.'
   }
   if (values.locality.trim().length < 2) {
-    errors.locality = 'Please enter your area in Gulbarga (e.g., Station Bazar).'
+    errors.locality = 'Please enter your city or area (e.g., Shambhognlli, Bidar, Vijayapura).'
   }
   return errors
 }
 
 export function formatEnquirySummary(values: EnquiryFormValues): string {
   const lines = [
-    'Hello IPM Pest Control Service (Gulbarga),',
+    'Hello Integrated Pest Management Services,',
     `New Enquiry from Website:`,
     `• Name: ${values.name.trim()}`,
     `• Phone: ${values.phone.trim()}`,

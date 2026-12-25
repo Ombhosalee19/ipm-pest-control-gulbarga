@@ -14,8 +14,9 @@ export function Footer() {
           <div className="lg:col-span-4 space-y-4">
             <BrandMark light />
             <p className="max-w-sm text-sm leading-relaxed text-[#CED6CB]/78">
-              {BUSINESS.subtitle} serving residential homes and commercial facilities across
-              Gulbarga (Kalaburagi) for {BUSINESS.yearsInBusiness} years.
+              Integrated Pest Management Services (Est. {BUSINESS.establishedYear}) delivering
+              residential, commercial, industrial, porous piping &amp; snake safety care across
+              India.
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <a
@@ -24,16 +25,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-full border border-[#F6F4EE]/16 px-3.5 py-1.5 text-xs text-[#F6F4EE] hover:border-[#E5B762]"
               >
-                <span>SVP Circle · {BUSINESS.rating}★ ({BUSINESS.ratingCount})</span>
-                <ExternalLink className="h-3 w-3 text-[#E5B762]" />
-              </a>
-              <a
-                href={BUSINESS.justdialAltUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#F6F4EE]/16 px-3.5 py-1.5 text-xs text-[#F6F4EE] hover:border-[#E5B762]"
-              >
-                <span>Station Bazar · {BUSINESS.altRating}★ ({BUSINESS.altRatingCount})</span>
+                <span>Justdial · {BUSINESS.rating}★ ({BUSINESS.ratingCount})</span>
                 <ExternalLink className="h-3 w-3 text-[#E5B762]" />
               </a>
               <a
@@ -47,7 +39,7 @@ export function Footer() {
               </a>
             </div>
             <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#E5B762]/90">
-              IPCA Member · {BUSINESS.branches.join(' · ')}
+              IPCA Member · {BUSINESS.branches.join(' · ')} · All Over India
             </p>
           </div>
 
@@ -112,7 +104,7 @@ export function Footer() {
             reserved.
           </p>
           <p>
-            Illustrative editorial photography · Business listing verified on{' '}
+            Service photography &amp; verified listing on{' '}
             <a
               href={BUSINESS.justdialUrl}
               target="_blank"

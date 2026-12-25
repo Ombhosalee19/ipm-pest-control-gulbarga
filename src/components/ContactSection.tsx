@@ -111,8 +111,8 @@ export function ContactSection({
                 </em>
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#E6EAE3]/78">
-                Call directly or send your enquiry on WhatsApp anytime—open 24 hours for
-                residential and commercial requests across Gulbarga.
+                Call directly or send your enquiry on WhatsApp—serving Gulbarga, Bidar,
+                Vijayapura, Yadgiri, and projects all over India.
               </p>
             </Reveal>
 
@@ -162,26 +162,19 @@ export function ContactSection({
                   ))}
                 </div>
                 <p className="text-[11px] text-[#CED6CB]/70">
-                  Justdial Helplines:{' '}
+                  Active Justdial Helpline:{' '}
                   <a
-                    href={buildPhoneUrl(`+91${BUSINESS.justdialPhone1.replace(/^0/, '')}`)}
+                    href={buildPhoneUrl(`+91${BUSINESS.justdialPhone.replace(/^0/, '')}`)}
                     className="font-mono underline decoration-[#F6F4EE]/30 underline-offset-2 hover:text-[#F6F4EE]"
                   >
-                    {BUSINESS.justdialPhone1}
-                  </a>
-                  {' · '}
-                  <a
-                    href={buildPhoneUrl(`+91${BUSINESS.justdialPhone2.replace(/^0/, '')}`)}
-                    className="font-mono underline decoration-[#F6F4EE]/30 underline-offset-2 hover:text-[#F6F4EE]"
-                  >
-                    {BUSINESS.justdialPhone2}
+                    {BUSINESS.justdialPhone}
                   </a>
                 </p>
               </div>
 
               <a
                 href={buildWhatsAppUrl(
-                  'Hello IPM Pest Control Service (Gulbarga), I would like to request an inspection quote.'
+                  'Hello Integrated Pest Management Services, I would like to request an inspection quote.'
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -235,9 +228,9 @@ export function ContactSection({
                     Hours
                   </p>
                   <p className="mt-1.5 text-sm font-medium text-[#F6F4EE]">
-                    {BUSINESS.hoursShort}
+                    8 AM – 10 PM
                   </p>
-                  <p className="text-[11px] text-[#CED6CB]/70">Office: 8 AM – 10 PM · Mon–Sun</p>
+                  <p className="text-[11px] text-[#CED6CB]/70">Mon–Sun · 24/7 Urgent</p>
                 </div>
                 <div className="rounded-2xl border border-[#F6F4EE]/12 bg-[#143025]/55 p-4">
                   <p className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[#E5B762]">
@@ -387,7 +380,7 @@ export function ContactSection({
                           type="text"
                           value={selectedLocality}
                           onChange={(e) => handleLocalityInput(e.target.value)}
-                          placeholder="e.g. Station Bazar, Sedam Road"
+                          placeholder="e.g. Shambhognlli, Bidar, Vijayapura, Yadgiri"
                           aria-invalid={Boolean(errors.locality)}
                           className="mt-1.5 w-full rounded-xl border border-[#CED6CB] bg-white px-4 py-3 text-sm text-[#0D1F18] placeholder:text-[#526058]/50 focus:border-[#1E6B4B]"
                         />

@@ -96,7 +96,7 @@ export function ServicesSection({
           </Reveal>
         </div>
 
-        <motion.div layout className="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+        <motion.div layout className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           <AnimatePresence mode="popLayout">
             {filtered.map((service, idx) => (
               <motion.article
@@ -188,7 +188,7 @@ export function ServicesSection({
               'Flies & Silverfish',
               'Lizards & Ticks',
               'Honey Bee Relocation',
-              'Snake Safety Control',
+              'Pan-India Industrial AMC',
             ].map((item) => (
               <span
                 key={item}

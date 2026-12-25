@@ -25,46 +25,78 @@ export interface TeamContact {
   readonly isWhatsApp?: boolean
 }
 
+export interface RegionalBranch {
+  readonly id: string
+  readonly city: string
+  readonly role: string
+  readonly note: string
+}
+
 export const BUSINESS = {
-  name: 'IPM Pest Control Service',
+  name: 'Integrated Pest Management Services',
   altName: 'Integrated Pest Management Services',
   shortName: 'IPM',
-  subtitle: 'Integrated Pest Management Services',
-  tagline: 'Protecting Gulbarga spaces with quiet precision since 2000.',
+  subtitle: 'Residential · Commercial · Industrial · All Over India',
+  tagline: 'Protecting homes, industries & infrastructure across India since 2014.',
   phoneDisplay: '8050995502',
   phoneFormatted: '+91 80509 95502',
   phoneE164: '+918050995502',
   whatsappDigits: '918050995502',
-  justdialPhone1: '08460453272',
-  justdialPhone2: '08487864752',
-  rating: 4.4,
-  ratingCount: 46,
-  altRating: 4.7,
-  altRatingCount: 35,
-  yearsInBusiness: 26,
-  establishedYear: 2000,
-  hoursShort: 'Open 24 Hrs',
-  hoursFull: 'Open 24 Hours · 7 Days a Week',
-  statusBadge: 'IPCA Member · Justdial Claimed',
-  locality: 'Station Bazar, Gulbarga',
-  city: 'Gulbarga (Kalaburagi)',
-  addressLine1: 'S.R. Chambers, 1st Floor, One Way Station Road',
-  addressLine2: 'Near SVP Circle & Railway Station, Station Bazar',
-  addressRegion: 'Gulbarga (Kalaburagi), Karnataka – 585102',
+  justdialPhone: '08487864752',
+  rating: 4.7,
+  ratingCount: 35,
+  yearsInBusiness: 12,
+  establishedYear: 2014,
+  hoursShort: '8 AM – 10 PM · Urgent 24/7',
+  hoursFull: 'Open 8:00 AM – 10:00 PM Daily · 24/7 Urgent Response',
+  statusBadge: 'IPCA Member · Verified Justdial Vendor',
+  locality: 'Shambhognlli, Kalaburagi',
+  city: 'Kalaburagi (Gulbarga)',
+  addressLine1: '1st SR, Chamber One-way, Station Rd',
+  addressLine2: 'near Dr.Arif Chest Hospital, Shambhognlli',
+  addressRegion: 'Kalaburagi, Karnataka 585101',
   fullAddress:
-    'S.R. Chambers, 1st Floor, One Way Station Road, Near SVP Circle & Railway Station, Station Bazar, Gulbarga (Kalaburagi), Karnataka – 585102',
-  branches: ['Gulbarga', 'Solapur', 'Pune', 'Mumbai', 'Kolhapur'] as const,
+    '1st SR, Chamber One-way, Station Rd, near Dr.Arif Chest Hospital, Shambhognlli, Kalaburagi, Karnataka 585101',
+  branches: ['Gulbarga', 'Bidar', 'Vijayapura', 'Yadgiri'] as const,
+  coverageNote: 'Services Available All Over India',
   justdialUrl:
-    'https://www.justdial.com/Gulbarga/Ipm-Pest-Control-Service-Near-Svp-Circle-Station-Bazar/9999P8472-8472-160109125100-R8R7_BZDET',
-  justdialGalleryUrl:
-    'https://www.justdial.com/Gulbarga/Ipm-Pest-Control-Service-Near-Svp-Circle-Station-Bazar/9999P8472-8472-160109125100-R8R7_BZDET/gallery?tab=by+user',
-  justdialAltUrl:
     'https://www.justdial.com/Gulbarga/Integrated-Pest-Management-Services-Gulbarga-Railway-Station-Station-Bazar/9999P8472-8472-150617164153-P3X5_BZDET',
+  justdialGalleryUrl:
+    'https://www.justdial.com/Gulbarga/Integrated-Pest-Management-Services-Gulbarga-Railway-Station-Station-Bazar/9999P8472-8472-150617164153-P3X5_BZDET/gallery',
   googleMapsUrl:
-    'https://www.google.com/maps/search/?api=1&query=SR+Chambers+One+Way+Station+Road+Station+Bazar+Kalaburagi+585102',
+    'https://www.google.com/maps/place/IPM+Pest+Control+Service/@17.3167195,76.8260823,17z/data=!4m6!3m5!1s0x3bc8c134dbb33e09:0x67413a7795670f01!8m2!3d17.3167195!4d76.8260823!16s%2Fg%2F11t8bvt15x',
+  googleMapsDirectionsUrl:
+    'https://www.google.com/maps/dir/?api=1&destination=17.3167195,76.8260823',
   googleMapsEmbedUrl:
-    'https://maps.google.com/maps?q=SVP%20Circle%20Station%20Bazar%20Kalaburagi%20585102&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    'https://maps.google.com/maps?q=17.3167195,76.8260823&t=&z=16&ie=UTF8&iwloc=&output=embed',
 } as const
+
+export const REGIONAL_BRANCHES: readonly RegionalBranch[] = [
+  {
+    id: 'gulbarga',
+    city: 'Gulbarga (Head Office)',
+    role: 'Primary HQ · Shambhognlli',
+    note: '1st SR, Chamber One-way, Station Rd, near Dr.Arif Chest Hospital, Shambhognlli, Kalaburagi 585101.',
+  },
+  {
+    id: 'bidar',
+    city: 'Bidar',
+    role: 'Regional Branch',
+    note: 'Serving homes, educational campuses, agro-godowns, healthcare facilities & new construction projects across Bidar district.',
+  },
+  {
+    id: 'vijayapura',
+    city: 'Vijayapura (Bijapur)',
+    role: 'Regional Branch',
+    note: 'Full anti-termite, porous piping, commercial AMC, rodent proofing & snake safety operations throughout Vijayapura.',
+  },
+  {
+    id: 'yadgiri',
+    city: 'Yadgiri',
+    role: 'Regional Branch',
+    note: 'Rapid-response residential care, grain storage fumigation, mosquito control & pre-construction termite protection.',
+  },
+] as const
 
 export const DIRECT_CONTACTS: readonly TeamContact[] = [
   {
@@ -90,35 +122,35 @@ export const NAV_LINKS = [
   { label: 'Commercial', href: '#commercial' },
   { label: 'Planner', href: '#planner' },
   { label: 'Method', href: '#method' },
-  { label: 'Areas', href: '#areas' },
+  { label: 'Branches', href: '#areas' },
   { label: 'Contact', href: '#contact' },
 ] as const
 
 export const MARQUEE_ITEMS = [
-  'IPCA Member · Est. 2000',
+  'Integrated Pest Management · Est. 2014',
+  'Porous Piping (Reticulation) Systems',
+  'Snake Safety & Rescue Control',
   'Pre-Construction Anti-Termite',
   'Herbal & Gel Pest Control',
   'Bed Bug Eradication',
   'Rodent Proofing & Control',
-  'Wood Borer Treatment',
-  'Commercial & Industrial AMC',
-  'Mosquito & Courtyard Defense',
-  'Branches: Gulbarga · Solapur · Pune · Mumbai · Kolhapur',
+  'Branches: Gulbarga · Bidar · Vijayapura · Yadgiri',
+  'Services Available All Over India',
 ] as const
 
 export const SERVICE_AREAS: readonly ServiceArea[] = [
   {
-    id: 'station-bazar',
-    name: 'Station Bazar',
-    zone: 'Central Hub',
-    note: 'Home dispatch base right near SVP Circle & Station Main Road.',
+    id: 'shambhognlli',
+    name: 'Shambhognlli',
+    zone: 'Head Office Hub',
+    note: 'Primary dispatch office at 1st SR, Chamber One-way, Station Rd, near Dr.Arif Chest Hospital.',
     featured: true,
   },
   {
-    id: 'svp-circle',
-    name: 'Near SVP Circle',
-    zone: 'Central Hub',
-    note: 'Immediate rapid-response coverage for shops, clinics & offices.',
+    id: 'station-road',
+    name: 'Station Road',
+    zone: 'Head Office Hub',
+    note: 'Immediate rapid-response coverage for clinics, shops, homes & offices near Station Rd.',
     featured: true,
   },
   {
@@ -185,24 +217,24 @@ export const SERVICE_AREAS: readonly ServiceArea[] = [
 
 export const HERITAGE_MILESTONES: readonly HeritageMilestone[] = [
   {
-    year: '2000',
+    year: '2014',
     title: 'Founded in Gulbarga',
-    detail: 'Began serving households and local businesses around Station Bazar with practical pest management.',
+    detail: 'Launched Integrated Pest Management Services at Shambhognlli, Kalaburagi serving local homes, shops & institutions.',
   },
   {
-    year: '2008',
-    title: 'Commercial IPM Expansion',
-    detail: 'Expanded scheduled maintenance programs for restaurants, offices, clinics, and storage facilities.',
+    year: '2017',
+    title: 'Regional Branch Growth',
+    detail: 'Expanded dedicated teams across Bidar, Vijayapura, and Yadgiri for residential & agro-commercial care.',
   },
   {
-    year: '2016',
-    title: 'Low-Odor Precision Methods',
-    detail: 'Adopted targeted gel baiting, moisture-led termite checks, and preventive proofing protocols.',
+    year: '2021',
+    title: 'Porous Piping & Safety',
+    detail: 'Scaled pre-construction porous piping reticulation networks, herbal/gel care, and humane snake safety protocols.',
   },
   {
     year: '2026',
-    title: '26 Years · Open 24 Hours',
-    detail: '4.4★ rated with 46 customer ratings on Justdial, supporting Kalaburagi around the clock.',
+    title: '12 Years · All Over India',
+    detail: '4.7★ verified Justdial rating (35 reviews), IPCA Member, supporting projects across India.',
   },
 ] as const
 
@@ -211,36 +243,36 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
     id: 'faq-safety',
     question: 'Are your treatments safe for families, children, and pets?',
     answer:
-      'Integrated Pest Management (IPM) prioritizes targeted, low-odor methods such as enclosed gel baiting and focused crevice treatments over unnecessary blanket spraying. Our technician explains exact re-entry timings and shares product safety guidance before every visit.',
+      'Integrated Pest Management (IPM) prioritizes targeted, low-odor herbal and gel methods such as enclosed gel baiting and focused crevice treatments over unnecessary blanket spraying. Our technician explains exact re-entry timings and safety guidance before every visit.',
   },
   {
-    id: 'faq-24hrs',
-    question: 'Do you really handle urgent enquiries 24 hours a day in Gulbarga?',
+    id: 'faq-porous',
+    question: 'What is a Porous Piping (Reticulation) Anti-Termite System?',
     answer:
-      'Yes. IPM Pest Control Service is listed as open 24 hours near SVP Circle, Station Bazar. Late-night visits are especially helpful for restaurants, clinics, and urgent pest sightings where daytime operations cannot be disrupted.',
+      'During pre-construction before flooring is laid, we install a network of perforated porous pipes beneath plinths and wall junctions connected to discreet recharge junction boxes. Years later, anti-termite solution can be pumped smoothly underground without drilling or damaging your tiles.',
+  },
+  {
+    id: 'faq-snake',
+    question: 'How does your Snake Safety & Control service work?',
+    answer:
+      'We handle urgent sightings calmly using safe equipment and coordinate humane relocation away from homes, farms, gardens, and factories. We also inspect compound gaps, tall grass, rubble, and rodent burrows to reduce future snake visits.',
+  },
+  {
+    id: 'faq-india',
+    question: 'Do you serve only Gulbarga, or other cities and states?',
+    answer:
+      'Our head office is at 1st SR, Chamber One-way, Station Rd, near Dr.Arif Chest Hospital, Shambhognlli, Kalaburagi, with regional branches in Bidar, Vijayapura, and Yadgiri. For commercial contracts, factories, warehouses, and porous piping projects, our team serves clients all over India.',
   },
   {
     id: 'faq-quote',
     question: 'How is the service cost determined?',
     answer:
-      'Every property differs in square footage, infestation severity, construction type, and pest species. Rather than quoting inaccurate flat guesses, we provide a clear written or verbal quote after discussing your space or completing an on-site inspection.',
-  },
-  {
-    id: 'faq-termite',
-    question: 'Do you offer both pre-construction and post-construction anti-termite service?',
-    answer:
-      'Yes. For new plots and builds we treat soil and foundation stages; for occupied homes and commercial interiors we inspect moisture-prone timber, skirting, and wall junctions to build a discreet protective barrier.',
+      'Every property differs in square footage, infestation severity, construction stage, and pest species. We share a clear, transparent quote after discussing your requirements or completing a site inspection.',
   },
   {
     id: 'faq-amc',
     question: 'Can offices, hotels, and warehouses sign an Annual Maintenance Contract (AMC)?',
     answer:
-      'Yes. Commercial pest control is a core specialty. We tailor monthly, bi-monthly, or quarterly inspection visits with discreet after-hours scheduling so your staff, guests, and stock stay protected consistently.',
-  },
-  {
-    id: 'faq-prep',
-    question: 'What preparation is needed before cockroach or bed bug service?',
-    answer:
-      'For odorless cockroach gel service, light kitchen clearing is usually enough. For bed bug treatments, laundering bed linens separately and providing clear access around mattresses, headboards, and bed frames helps achieve thorough results.',
+      'Yes. Commercial and industrial pest control is a core specialty. We tailor monthly, bi-monthly, or quarterly inspection visits with discreet scheduling so staff, guests, and stock stay protected consistently.',
   },
 ] as const

@@ -148,7 +148,7 @@ export function CommercialSection({ onEnquireSector }: CommercialSectionProps) {
                   </button>
                   <a
                     href={buildWhatsAppUrl(
-                      `Hello IPM Pest Control Service (Gulbarga), I would like to discuss a commercial pest control plan for: ${activeSector.label}.`
+                      `Hello Integrated Pest Management Services, I would like to discuss a commercial pest control plan for: ${activeSector.label}.`
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
