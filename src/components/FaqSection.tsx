@@ -13,7 +13,7 @@ export function FaqSection() {
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center">
           <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#1E6B4B]">
-            07 · Common Questions
+            08 · Common Questions
           </p>
           <h2 className="mt-3 font-sans text-3xl sm:text-5xl font-semibold tracking-[-0.03em] text-[#0D1F18]">
             Clear answers before{' '}

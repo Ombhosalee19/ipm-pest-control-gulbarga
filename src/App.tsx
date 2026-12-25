@@ -6,6 +6,7 @@ import { ContactSection } from './components/ContactSection'
 import { EstimatorSection } from './components/EstimatorSection'
 import { FaqSection } from './components/FaqSection'
 import { Footer } from './components/Footer'
+import { GallerySection } from './components/GallerySection'
 import { Hero } from './components/Hero'
 import { MarqueeStrip } from './components/MarqueeStrip'
 import { ScrollProgressRail } from './components/MotionPrimitives'
@@ -71,6 +72,7 @@ export function App() {
           />
           <EstimatorSection onCopySuccess={showToast} />
           <ProcessSection />
+          <GallerySection />
           <ReputationSection />
           <AreasMapSection
             onSelectLocalityEnquire={(locality) => scrollToContact(undefined, locality)}

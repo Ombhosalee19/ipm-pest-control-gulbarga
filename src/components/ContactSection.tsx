@@ -102,7 +102,7 @@ export function ContactSection({
           <div className="lg:col-span-5 space-y-6">
             <Reveal>
               <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#E5B762]">
-                08 · Contact &amp; Enquire Now
+                09 · Contact &amp; Enquire Now
               </p>
               <h2 className="mt-3 font-sans text-3xl sm:text-5xl font-semibold tracking-[-0.03em] leading-[1.08]">
                 Ready for a spotless,{' '}

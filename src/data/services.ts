@@ -1,6 +1,6 @@
+import workPorousFloor from '../assets/gallery/work-porous-floor.jpg'
 import realFumigation from '../assets/real-fumigation.jpg'
 import realMosquito from '../assets/real-mosquito.jpg'
-import realPorousPiping from '../assets/real-porous-piping.jpg'
 import realRodent from '../assets/real-rodent.jpg'
 import realSnake from '../assets/real-snake.jpg'
 import realTermiteDamage from '../assets/real-termite-damage.jpg'
@@ -72,8 +72,8 @@ export const PEST_SERVICES: readonly PestService[] = [
     methodLabel: 'Sub-Floor Reticulation',
     duration: '1 – 2 days (project size)',
     cadence: 'One-Time Install + Periodic Recharge',
-    image: realPorousPiping,
-    imageAlt: 'Underground perforated porous pipe installed in a compacted gravel and soil construction trench',
+    image: workPorousFloor,
+    imageAlt: 'Real black porous anti-termite reticulation pipe grid installed across an indoor concrete floor before tiling',
     signs: [
       'New residential house, villa, apartment, hospital, or commercial plinth stage',
       'High-value marble, granite, or wooden flooring you never want drilled later',

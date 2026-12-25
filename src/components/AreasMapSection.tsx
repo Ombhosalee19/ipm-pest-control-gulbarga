@@ -25,7 +25,7 @@ export function AreasMapSection({ onSelectLocalityEnquire }: AreasMapSectionProp
           <div className="lg:col-span-6 space-y-8">
             <Reveal>
               <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#1E6B4B]">
-                06 · Branches &amp; Pan-India Reach
+                07 · Branches &amp; Pan-India Reach
               </p>
               <h2 className="mt-3 font-sans text-3xl sm:text-5xl font-semibold tracking-[-0.03em] leading-[1.08] text-[#0D1F18]">
                 Regional branches,{' '}

@@ -121,7 +121,7 @@ export const NAV_LINKS = [
   { label: 'Services', href: '#services' },
   { label: 'Commercial', href: '#commercial' },
   { label: 'Planner', href: '#planner' },
-  { label: 'Method', href: '#method' },
+  { label: 'Gallery', href: '#gallery' },
   { label: 'Branches', href: '#areas' },
   { label: 'Contact', href: '#contact' },
 ] as const

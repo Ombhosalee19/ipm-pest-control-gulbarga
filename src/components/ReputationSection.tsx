@@ -11,7 +11,7 @@ export function ReputationSection() {
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-7">
             <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#E5B762]">
-              05 · Heritage &amp; Verified Reputation
+              06 · Heritage &amp; Verified Reputation
             </p>
             <h2 className="mt-3 font-sans text-3xl sm:text-5xl font-semibold tracking-[-0.03em] leading-[1.08]">
               Over a decade of{' '}
